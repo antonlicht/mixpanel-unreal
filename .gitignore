@@ -1,0 +1,18 @@
+# Unreal build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

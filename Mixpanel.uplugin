@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 30100,
+	"VersionName": "3.1.0",
+	"FriendlyName": "Mixpanel",
+	"Description": "Unofficial Unreal Engine tracking SDK for Mixpanel Analytics developed and maintained by Anton Licht.",
+	"Category": "Analytics",
+	"CreatedBy": "Anton Licht",
+	"CreatedByURL": "https://antonlicht.com",
+	"DocsURL": "https://antonlicht.com/docs/mixpanel-unreal",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/antonlicht/mixpanel-unreal/issues",
+	"EnabledByDefault": false,
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "Mixpanel",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
