@@ -1,6 +1,6 @@
 # Changelog
 
-## [v3.1.0](https://github.com/antonlicht/mixpanel-unreal/tree/v3.1.0) (unreleased)
+## [v3.1.0](https://github.com/antonlicht/mixpanel-unreal/tree/v3.1.0)
 
 First release.
 
